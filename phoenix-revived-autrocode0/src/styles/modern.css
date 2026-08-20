@@ -1,0 +1,55 @@
+/* Phoenix Engine - Modern CSS System */
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #fcfcf9;
+  --bg-elevated: #ffffff;
+  --fg: #111110;
+  --muted: #6b6b68;
+  --border: #e8e6e1;
+  --accent: #ff4d00;
+  --accent-2: #0a0a0a;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  font-family: 'Geist', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.phoenix-root {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 32px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+button {
+  font-family: inherit;
+  background: var(--accent-2);
+  color: white;
+  border: 0;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Legacy Migrated Styles */
+
+
+/* Modern utilities */
+.glass {
+  backdrop-filter: blur(16px);
+  background: rgba(255,255,255,0.8);
+  border: 1px solid var(--border);
+}
